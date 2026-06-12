@@ -51,7 +51,7 @@ export default function Contact() {
 
         <div className="grid md:grid-cols-5 gap-16 md:gap-20 items-start">
           <div className="md:col-span-2 space-y-6">
-            <p className="text-lg text-frost-200/60 leading-relaxed">
+            <p className="text-lg text-frost-200/70 leading-relaxed">
               ¿Tienes un proyecto en mente, una idea que quieras desarrollar o simplemente
               quieres conectar? Estoy abierta a colaborar, aprender y construir cosas
               interesantes juntos.
@@ -64,7 +64,7 @@ export default function Contact() {
                   href={href}
                   target={href.startsWith('mailto') ? undefined : '_blank'}
                   rel={href.startsWith('mailto') ? undefined : 'noopener noreferrer'}
-                  className="flex items-center gap-3 text-sm text-frost-200/50 hover:text-nebula-400 transition-colors duration-300 w-fit"
+                  className="flex items-center gap-3 text-sm text-frost-200/50 hover:text-nebula-400 transition-colors duration-300 w-fit rounded-md"
                 >
                   <span className="shrink-0">{icon}</span>
                   {label === 'Correo' ? 'escobarplazamonica@gmail.com' : `/${label}`}
@@ -75,19 +75,19 @@ export default function Contact() {
 
           <div className="md:col-span-3">
             {status === 'success' ? (
-              <div className="flex flex-col items-center justify-center p-10 rounded-2xl bg-space-800/40 border border-white/5 text-center space-y-4">
+              <div className="flex flex-col items-center justify-center p-10 rounded-xl bg-space-800/40 border border-white/5 text-center space-y-4">
                 <span className="text-aurora-400">
                   <CheckCircle2 size={48} strokeWidth={1.5} />
                 </span>
                 <p className="text-xl font-display font-semibold text-white">
                   ¡Mensaje enviado!
                 </p>
-                <p className="text-sm text-frost-200/50 max-w-xs">
+                <p className="text-sm text-frost-200/60 max-w-xs">
                   Gracias por escribirme. Te responderé lo antes posible.
                 </p>
                 <button
                   onClick={handleReset}
-                  className="mt-2 text-sm text-nebula-400 hover:text-nebula-300 transition-colors underline underline-offset-4"
+                  className="mt-2 text-sm text-nebula-400 hover:text-nebula-300 transition-colors underline underline-offset-4 rounded-md"
                 >
                   Enviar otro mensaje
                 </button>
@@ -103,7 +103,7 @@ export default function Contact() {
                     type="text"
                     required
                     disabled={status === 'loading'}
-                    className="w-full px-4 py-3 bg-space-800/40 border border-white/10 rounded-lg text-white text-sm placeholder:text-frost-200/20 focus:outline-none focus:border-nebula-500 focus:ring-1 focus:ring-nebula-500/30 transition-all duration-300 disabled:opacity-50"
+                    className="w-full px-4 py-3 bg-space-800/40 border border-white/10 rounded-xl text-white text-sm placeholder:text-frost-200/20 focus:outline-none focus:border-nebula-500 focus:ring-1 focus:ring-nebula-500/30 transition-all duration-300 disabled:opacity-50"
                     placeholder="Tu nombre"
                   />
                 </div>
@@ -117,7 +117,7 @@ export default function Contact() {
                     type="email"
                     required
                     disabled={status === 'loading'}
-                    className="w-full px-4 py-3 bg-space-800/40 border border-white/10 rounded-lg text-white text-sm placeholder:text-frost-200/20 focus:outline-none focus:border-nebula-500 focus:ring-1 focus:ring-nebula-500/30 transition-all duration-300 disabled:opacity-50"
+                    className="w-full px-4 py-3 bg-space-800/40 border border-white/10 rounded-xl text-white text-sm placeholder:text-frost-200/20 focus:outline-none focus:border-nebula-500 focus:ring-1 focus:ring-nebula-500/30 transition-all duration-300 disabled:opacity-50"
                     placeholder="tu@correo.com"
                   />
                 </div>
@@ -131,7 +131,7 @@ export default function Contact() {
                     rows={5}
                     required
                     disabled={status === 'loading'}
-                    className="w-full px-4 py-3 bg-space-800/40 border border-white/10 rounded-lg text-white text-sm placeholder:text-frost-200/20 focus:outline-none focus:border-nebula-500 focus:ring-1 focus:ring-nebula-500/30 transition-all duration-300 resize-none disabled:opacity-50"
+                    className="w-full px-4 py-3 bg-space-800/40 border border-white/10 rounded-xl text-white text-sm placeholder:text-frost-200/20 focus:outline-none focus:border-nebula-500 focus:ring-1 focus:ring-nebula-500/30 transition-all duration-300 resize-none disabled:opacity-50"
                     placeholder="Cuéntame sobre tu proyecto..."
                   />
                 </div>
@@ -139,7 +139,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={status === 'loading'}
-                  className="w-full flex items-center justify-center gap-2 px-8 py-3 bg-nebula-500 hover:bg-nebula-400 disabled:bg-nebula-500/50 text-white rounded-lg font-medium transition-all duration-300 shadow-lg shadow-nebula-500/20 disabled:cursor-not-allowed"
+                  className="w-full flex items-center justify-center gap-2 px-8 py-3 bg-nebula-500 hover:bg-nebula-400 disabled:bg-nebula-500/50 text-white rounded-xl font-medium transition-all duration-300 shadow-lg shadow-nebula-500/20 disabled:cursor-not-allowed"
                 >
                   {status === 'loading' ? (
                     <>

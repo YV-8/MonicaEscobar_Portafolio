@@ -31,7 +31,7 @@ export default function Navbar() {
       aria-label="Navegación principal"
     >
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="#hero" className="text-lg font-display font-bold text-white tracking-tight">
+        <a href="#hero" className="text-lg font-display font-bold text-white tracking-tight rounded-lg transition-colors">
           ME<span className="text-nebula-400">.</span>
         </a>
 
@@ -40,7 +40,7 @@ export default function Navbar() {
             <a
               key={href}
               href={href}
-              className="relative py-1 after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-nebula-400 after:transition-all after:duration-300 hover:after:w-full hover:text-nebula-400 transition-colors"
+              className="relative py-1 rounded-md after:absolute after:bottom-0 after:left-0 after:h-px after:w-0 after:bg-nebula-400 after:transition-all after:duration-300 hover:after:w-full hover:text-nebula-400 transition-colors"
             >
               {label}
             </a>
@@ -49,7 +49,7 @@ export default function Navbar() {
 
         <button
           onClick={() => setIsOpen((prev) => !prev)}
-          className="md:hidden relative w-6 h-5 flex flex-col justify-between"
+          className="md:hidden relative w-6 h-5 flex flex-col justify-between rounded-md"
           aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
           aria-expanded={isOpen}
         >

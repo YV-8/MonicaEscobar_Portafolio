@@ -39,7 +39,7 @@ export default function About() {
         </div>
 
         <div className="grid md:grid-cols-5 gap-12">
-          <div className="md:col-span-3 text-frost-200/60 leading-relaxed space-y-5 text-base md:text-lg">
+          <div className="md:col-span-3 text-frost-200/70 leading-relaxed space-y-5 text-base md:text-lg">
             <p>
               <span className="text-nebula-300 font-medium">Monica Escobar Plaza</span>
               . Mi camino en el desarrollo de software comenzó siendo caótico. Al principio,
@@ -68,14 +68,14 @@ export default function About() {
           </div>
 
           <div className="md:col-span-2">
-            <div className="sticky top-28 space-y-4 p-6 rounded-2xl bg-space-800/40 border border-white/5 backdrop-blur-sm">
+            <div className="sticky top-28 space-y-4 p-6 rounded-xl bg-space-800/40 border border-white/5 backdrop-blur-sm">
               {QUICK_FACTS.map(({ label, value, icon }) => (
                 <div key={label} className="flex items-start gap-4 py-3">
                   <span className="text-nebula-400/70 shrink-0 mt-0.5">
                     {icon}
                   </span>
                   <div>
-                    <p className="text-xs text-frost-200/30 font-mono uppercase tracking-wider mb-0.5">
+                    <p className="text-xs text-frost-200/40 font-mono uppercase tracking-wider mb-0.5">
                       {label}
                     </p>
                     <p className="text-sm text-frost-200/80 font-medium">
@@ -86,7 +86,7 @@ export default function About() {
               ))}
 
               <div className="border-t border-white/5 pt-4 mt-2">
-                <p className="text-xs text-frost-200/30 font-mono uppercase tracking-wider mb-2">
+                <p className="text-xs text-frost-200/40 font-mono uppercase tracking-wider mb-2">
                   Stack actual
                 </p>
                 <div className="flex flex-wrap gap-2">

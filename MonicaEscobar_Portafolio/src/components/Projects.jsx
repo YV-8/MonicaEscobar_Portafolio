@@ -40,7 +40,7 @@ export default function Projects() {
           {PROJECTS.map(({ title, description, tags, repo, gradient }) => (
             <article
               key={title}
-              className="group rounded-2xl bg-space-800/40 border border-white/5 overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-nebula-500/20 hover:shadow-xl hover:shadow-black/20"
+              className="group rounded-xl bg-space-800/40 border border-white/5 overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-nebula-500/20 hover:shadow-xl hover:shadow-black/20"
             >
               <div
                 className={`h-44 bg-gradient-to-br ${gradient} flex items-end p-6`}
@@ -51,7 +51,7 @@ export default function Projects() {
               </div>
 
               <div className="p-6 space-y-4">
-                <p className="text-sm text-frost-200/60 leading-relaxed">
+                <p className="text-sm text-frost-200/70 leading-relaxed">
                   {description}
                 </p>
 
@@ -71,7 +71,7 @@ export default function Projects() {
                     href={repo}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-xs font-medium text-frost-200/60 hover:text-nebula-400 transition-colors duration-300"
+                    className="flex items-center gap-2 text-xs font-medium text-frost-300 hover:text-nebula-400 transition-colors duration-300"
                   >
                     <GithubIcon size={15} strokeWidth={1.5} />
                     Ver Código
@@ -80,7 +80,7 @@ export default function Projects() {
                     href={repo}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-xs font-medium text-frost-200/60 hover:text-nebula-400 transition-colors duration-300"
+                    className="flex items-center gap-2 text-xs font-medium text-frost-300 hover:text-nebula-400 transition-colors duration-300"
                   >
                     <ExternalLink size={15} strokeWidth={1.5} />
                     Demo en Vivo
